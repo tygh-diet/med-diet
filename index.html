@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>台式地中海飲食｜衛教互動指南</title>
+  <meta name="description" content="衛生福利部桃園醫院營養科原著：用台灣在地食材輕鬆實踐地中海飲食，包含互動飲食金字塔、每餐/每天/每週食材清單、三套示範便當與三餐愛的小叮嚀。" />
+  <meta property="og:title" content="台式地中海飲食｜手機互動衛教指南" />
+  <meta property="og:description" content="台灣四面環海，用苦茶油、在地彩虹蔬果、秋刀魚與豆腐，輕鬆吃出護心抗發炎的台式地中海餐桌！" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-soft: #F4EFE6;
+      --border: #E8DFD1;
+      --text: #2C2A29;
+      --text-muted: #5F5B56;
+
+      --olive: #356347;
+      --olive-light: #EAF3ED;
+      --terracotta: #C4532E;
+      --terracotta-light: #FDF0EB;
+      --ocean: #23648E;
+      --ocean-light: #EAF4FA;
+      --plum: #6C4496;
+      --plum-light: #F3EEF9;
+      --slate: #4B5563;
+      --slate-light: #F1F3F5;
+      --amber: #B4690E;
+      --amber-light: #FEF6E7;
+
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 6px 20px rgba(44, 42, 41, 0.06);
+      --font-scale: 1;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: calc(16px * var(--font-scale));
+    }
+
+    html.font-lg { --font-scale: 1.15; }
+    html.font-xl { --font-scale: 1.3; }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'Microsoft JhengHei', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding-bottom: 5rem;
+    }
+
+    /* Sticky Top Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.6rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 900;
+      font-size: 1rem;
+      color: var(--olive);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .font-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.2rem;
+    }
+
+    .font-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.28rem 0.6rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .font-btn.active {
+      background: var(--olive);
+      color: #fff;
+    }
+
+    /* Quick Jump Pills */
+    .quick-nav {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.45rem 1rem 0.6rem;
+      display: flex;
+      gap: 0.45rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .quick-nav::-webkit-scrollbar { display: none; }
+
+    .nav-pill {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      transition: all 0.2s;
+    }
+    .nav-pill:hover, .nav-pill:active {
+      background: var(--olive);
+      color: #fff;
+      border-color: var(--olive);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1rem 1rem 2rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--olive-light);
+      overflow: hidden;
+    }
+
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-body {
+      padding: 1.35rem 1.25rem 1.5rem;
+    }
+
+    .dept-badge {
+      display: inline-block;
+      background: var(--olive-light);
+      color: var(--olive);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.65rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.85rem;
+      line-height: 1.3;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-lead {
+      margin: 0 0 1rem;
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .dish-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.75rem;
+    }
+
+    .chip {
+      background: var(--surface-soft);
+      color: var(--olive);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    /* Section Card */
+    .section {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 1.35rem 1.2rem;
+      margin-bottom: 1.35rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      scroll-margin-top: 6.5rem;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.7rem;
+      border-bottom: 2px solid var(--surface-soft);
+    }
+
+    .freq-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 900;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge-meal { background: var(--terracotta-light); color: var(--terracotta); }
+    .badge-day { background: var(--ocean-light); color: var(--ocean); }
+    .badge-week { background: var(--plum-light); color: var(--plum); }
+    .badge-less { background: var(--slate-light); color: var(--slate); }
+    .badge-olive { background: var(--olive-light); color: var(--olive); }
+
+    h2 {
+      margin: 0;
+      font-size: 1.35rem;
+      line-height: 1.35;
+    }
+
+    h3 {
+      margin: 1.15rem 0 0.55rem;
+      font-size: 1.1rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    p { margin: 0 0 0.8rem; }
+    p:last-child { margin-bottom: 0; }
+
+    /* Interactive Pyramid */
+    .pyramid-hint {
+      font-size: 0.9rem;
+      color: var(--olive);
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 0.85rem;
+    }
+
+    .pyramid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.45rem;
+      margin: 0.5rem auto 0.25rem;
+      max-width: 540px;
+    }
+
+    .pyramid-tier {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      border-radius: var(--radius-md);
+      padding: 0.7rem 0.9rem;
+      font-weight: 700;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+
+    .pyramid-tier:hover, .pyramid-tier:active {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    }
+
+    .pyramid-tier small {
+      display: block;
+      font-weight: 500;
+      font-size: 0.82rem;
+      opacity: 0.92;
+      margin-top: 0.15rem;
+    }
+
+    .tier-1 { width: 52%; background: var(--slate-light); color: var(--slate); border-color: #CBD5E1; }
+    .tier-2 { width: 68%; background: var(--plum-light); color: var(--plum); border-color: #D8C7EE; }
+    .tier-3 { width: 82%; background: var(--ocean-light); color: var(--ocean); border-color: #BBDDF0; }
+    .tier-4 { width: 94%; background: var(--terracotta-light); color: var(--terracotta); border-color: #F2C7B8; }
+    .tier-base { width: 100%; background: var(--olive); color: #FFFFFF; }
+
+    /* Subcards & Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+      margin: 0.75rem 0;
+    }
+
+    .info-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 0.95rem 1rem;
+    }
+
+    .info-card-title {
+      font-weight: 900;
+      font-size: 1.02rem;
+      margin-bottom: 0.35rem;
+      color: var(--text);
+    }
+
+    /* Rainbow Veggies */
+    .rainbow-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin: 0.75rem 0;
+    }
+
+    .rainbow-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      border-left: 6px solid #ccc;
+    }
+
+    .r-red { border-left-color: #D64545; background: #FDF3F3; }
+    .r-yellow { border-left-color: #E09F1F; background: #FEF9EC; }
+    .r-green { border-left-color: #2E8B57; background: #EEF8F2; }
+    .r-white { border-left-color: #94A3B8; background: #F8FAFC; }
+    .r-purple { border-left-color: #7C3AED; background: #F5F1FE; }
+    .r-black { border-left-color: #334155; background: #F1F5F9; }
+
+    .rainbow-label {
+      font-weight: 900;
+      min-width: 2.6rem;
+      font-size: 0.92rem;
+    }
+
+    /* Feature Image inside section */
+    .feature-img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      margin: 0.75rem 0;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    /* Spice Tags */
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 0.6rem 0;
+    }
+
+    .tag {
+      background: var(--ocean-light);
+      color: var(--ocean);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .tag-grain {
+      background: var(--terracotta-light);
+      color: var(--terracotta);
+    }
+
+    .tag-fish {
+      background: var(--plum-light);
+      color: var(--plum);
+    }
+
+    /* Callout / Tip Box */
+    .callout {
+      background: var(--amber-light);
+      border-left: 5px solid var(--amber);
+      border-radius: var(--radius-sm);
+      padding: 0.9rem 1rem;
+      margin: 0.9rem 0;
+      font-size: 0.95rem;
+    }
+
+    .callout-olive {
+      background: var(--olive-light);
+      border-left: 5px solid var(--olive);
+    }
+
+    .callout strong {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--text);
+    }
+
+    /* Accordion for Patient FAQ */
+    details.faq {
+      background: var(--olive-light);
+      border: 1px solid #C6DEC9;
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1rem;
+      margin: 0.9rem 0;
+    }
+
+    details.faq summary {
+      font-weight: 900;
+      color: var(--olive);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq summary::after {
+      content: "＋";
+      font-size: 1.15rem;
+      font-weight: 900;
+    }
+    details.faq[open] summary::after { content: "－"; }
+    details.faq .faq-body {
+      margin-top: 0.65rem;
+      padding-top: 0.65rem;
+      border-top: 1px dashed #B0CFB6;
+      font-size: 0.95rem;
+    }
+
+    /* Bento Tabs */
+    .tab-bar {
+      display: flex;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      flex: 1 1 30%;
+      border: 2px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 0.6rem 0.5rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.2s;
+      text-align: center;
+    }
+
+    .tab-btn.active {
+      background: var(--olive);
+      color: #fff;
+      border-color: var(--olive);
+    }
+
+    .bento-panel { display: none; }
+    .bento-panel.active { display: block; animation: fadeIn 0.25s ease; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .bento-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      margin-bottom: 0.85rem;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    .dish-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .dish-list li {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem;
+      padding: 0.6rem 0.8rem;
+      background: var(--bg);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+
+    .dish-name { font-weight: 700; }
+
+    /* Daily Meal Tips */
+    .meal-tip-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .meal-tip-card:last-child { margin-bottom: 0; }
+
+    .meal-title {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 900;
+      font-size: 1.08rem;
+      margin-bottom: 0.4rem;
+      color: var(--olive);
+    }
+
+    .meal-menu {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+
+    .meal-note {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      background: #fff;
+      padding: 0.65rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border-left: 4px solid var(--terracotta);
+    }
+
+    /* Interactive Checklist */
+    .checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      margin: 0.75rem 0 1rem;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 0.9rem;
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: all 0.2s;
+      user-select: none;
+    }
+
+    .check-item input {
+      width: 1.3rem;
+      height: 1.3rem;
+      accent-color: var(--olive);
+      flex-shrink: 0;
+    }
+
+    .check-item.checked {
+      background: var(--olive-light);
+      border-color: var(--olive);
+    }
+
+    .score-box {
+      text-align: center;
+      padding: 1rem;
+      border-radius: var(--radius-md);
+      background: var(--olive-light);
+      color: var(--olive);
+      font-weight: 700;
+      margin-bottom: 0.9rem;
+    }
+
+    .nickname-row {
+      margin-bottom: 0.85rem;
+    }
+
+    .nickname-row label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+
+    .nickname-input {
+      width: 100%;
+      padding: 0.65rem 0.85rem;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 1rem;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .nickname-input:focus {
+      outline: none;
+      border-color: var(--olive);
+      background: #fff;
+    }
+
+    .checkin-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .btn-primary {
+      flex: 1 1 200px;
+      border: none;
+      background: var(--terracotta);
+      color: #fff;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 900;
+      padding: 0.8rem 1.1rem;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: transform 0.15s, opacity 0.15s;
+    }
+
+    .btn-primary:active { transform: scale(0.98); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .btn-secondary {
+      flex: 1 1 180px;
+      border: 2px solid var(--olive);
+      background: #fff;
+      color: var(--olive);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+    }
+
+    .sync-status {
+      font-size: 0.88rem;
+      text-align: center;
+      color: var(--olive);
+      min-height: 1.3rem;
+      margin-bottom: 0.8rem;
+      font-weight: 700;
+    }
+
+    .history-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+    }
+
+    .history-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .stat-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.65rem;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: var(--olive);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 0.35rem;
+    }
+
+    .day-cell {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 0.2rem;
+      text-align: center;
+      font-size: 0.75rem;
+    }
+
+    .day-cell.done {
+      background: var(--olive-light);
+      border-color: var(--olive);
+      color: var(--olive);
+      font-weight: 700;
+    }
+
+    .day-cell.perfect {
+      background: var(--olive);
+      border-color: var(--olive);
+      color: #fff;
+      font-weight: 900;
+    }
+
+    .day-cell .d-date { display: block; opacity: 0.85; font-size: 0.72rem; }
+    .day-cell .d-score { display: block; margin-top: 0.15rem; font-size: 0.85rem; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 1rem 0.5rem 2rem;
+      line-height: 1.7;
+    }
+
+    .back-top {
+      position: fixed;
+      right: 1rem;
+      bottom: 1.25rem;
+      background: var(--olive);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 0.65rem 1rem;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      box-shadow: 0 6px 16px rgba(53, 99, 71, 0.3);
+      cursor: pointer;
+      z-index: 90;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 1.6rem; }
+      .tier-1 { width: 64%; }
+      .tier-2 { width: 76%; }
+      .tier-3 { width: 88%; }
+      .tier-4 { width: 96%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">🌿 台式地中海飲食</a>
+      <div class="font-controls" aria-label="字體大小調整">
+        <button class="font-btn active" onclick="setFont('normal', this)">標準</button>
+        <button class="font-btn" onclick="setFont('lg', this)">大字</button>
+        <button class="font-btn" onclick="setFont('xl', this)">特大</button>
+      </div>
+    </div>
+    <nav class="quick-nav" aria-label="快速導覽">
+      <a href="#pyramid" class="nav-pill">🔺 金字塔</a>
+      <a href="#every-meal" class="nav-pill">🔴 每餐吃</a>
+      <a href="#every-day" class="nav-pill">🔵 每天吃</a>
+      <a href="#every-week" class="nav-pill">🟣 每週吃</a>
+      <a href="#eat-less" class="nav-pill">⚫ 少吃/飲品</a>
+      <a href="#bentos" class="nav-pill">🍱 示範套餐</a>
+      <a href="#meal-tips" class="nav-pill">💡 三餐叮嚀</a>
+      <a href="#checkin" class="nav-pill">✅ 今日自檢</a>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-img-wrap">
+        <img src="images/hero-banner.jpg" alt="台式地中海飲食在地食材總覽" />
+      </div>
+      <div class="hero-body">
+        <span class="dept-badge">衛生福利部桃園醫院 營養科｜衛教數位版</span>
+        <h1>台式地中海飲食</h1>
+        <p class="hero-lead">
+          許多研究發現，環地中海居民雖然用油量高，但心血管疾病比例卻偏低。台灣雖然不在地中海，但<strong>四面環海、物產豐饒</strong>，只要善用在地好油、當季彩虹蔬果與海鮮豆腐，家常菜就能輕鬆變身護心抗發炎的「台式地中海佳餚」！
+        </p>
+        <div class="dish-chips">
+          <span class="chip">🐟 檸香烤秋刀魚</span>
+          <span class="chip">🦑 三杯透抽</span>
+          <span class="chip">🍅 蕃茄炒蛋</span>
+          <span class="chip">🌶️ 辣香小魚豆干片</span>
+          <span class="chip">🦪 豉汁蚵仔豆腐</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Pyramid -->
+    <section id="pyramid" class="section">
+      <div class="section-header">
+        <span class="freq-badge badge-olive">一圖看懂</span>
+        <h2>台式地中海飲食金字塔</h2>
+      </div>
+      <p class="pyramid-hint">👇 點選金字塔任一層，直接看詳細食材與份量建議</p>
+      <div class="pyramid">
+        <a href="#eat-less" class="pyramid-tier tier-1">
+          儘量少吃＆無酒精抗氧化
+          <small>甜點少吃｜以茶、葡萄、桑椹替代紅酒</small>
+        </a>
+        <a href="#every-week" class="pyramid-tier tier-2">
+          每週吃
+          <small>黃豆製品 ≥2份・魚貝 ≥2份・白肉/蛋・少紅肉</small>
+        </a>
+        <a href="#every-day" class="pyramid-tier tier-3">
+          每天吃
+          <small>天然辛香料減鹽・堅果 1–2份・乳品 2份</small>
+        </a>
+        <a href="#every-meal" class="pyramid-tier tier-4">
+          每餐吃（餐盤主角）
+          <small>≥1/3 全穀雜糧・蔬菜 ≥2份・水果 1–2份・台灣好油 1大匙</small>
+        </a>
+        <div class="pyramid-tier tier-base">
+          💧 每天足量喝水・🏃 規律運動・🤝 維持良好社交活動
+        </div>
+      </div>
+    </section>
+
+    <!-- 每餐吃 -->
+    <section id="every-meal" class="section">
+      <div class="section-header">
+        <span class="freq-badge badge-meal">每餐吃</span>
+        <h2>全穀雜糧、彩虹蔬果與台灣好油</h2>
+      </div>
+
+      <h3>🌾 1. 至少 1/3 全穀雜糧類</h3>
+      <p>用未精製全穀取代部分白米飯與白麵條，能攝取到更豐富的<strong>維生素 B 群、葉酸、鉀、鈣、鎂及膳食纖維</strong>。</p>
+      <div class="tag-cloud">
+        <span class="tag tag-grain">米類（糙米、紫米、黑米）</span>
+        <span class="tag tag-grain">麥類（燕麥、全麥）</span>
+        <span class="tag tag-grain">根莖類（地瓜、山藥）</span>
+        <span class="tag tag-grain">雜糧類（玉米、薏仁）</span>
+        <span class="tag tag-grain">乾豆類（紅豆、綠豆）</span>
+      </div>
+
+      <h3>🌈 2. 彩虹蔬果：蔬菜至少 2 份、水果 1–2 份</h3>
+      <p>每餐多變換不同顏色的在地蔬果，攝取多元植化素幫助身體抗發炎：</p>
+      <div class="rainbow-list">
+        <div class="rainbow-row r-red">
+          <span class="rainbow-label">紅色</span>
+          <span>紅鳳菜、紅莧菜、紅甜椒、紅火龍果、西瓜、蕃茄</span>
+        </div>
+        <div class="rainbow-row r-yellow">
+          <span class="rainbow-label">黃橘</span>
+          <span>胡蘿蔔、柿子、木瓜、芒果</span>
+        </div>
+        <div class="rainbow-row r-green">
+          <span class="rainbow-label">綠色</span>
+          <span>地瓜葉、大陸妹、秋葵、空心菜、油菜、皇宮菜</span>
+        </div>
+        <div class="rainbow-row r-white">
+          <span class="rainbow-label">白色</span>
+          <span>金針菇、美白菇、精靈菇、苦瓜、白菜、高麗菜、洋蔥、竹筍、茭白筍</span>
+        </div>
+        <div class="rainbow-row r-purple">
+          <span class="rainbow-label">紫色</span>
+          <span>紫菜、茄子、葡萄</span>
+        </div>
+        <div class="rainbow-row r-black">
+          <span class="rainbow-label">黑色</span>
+          <span>乾香菇及新鮮香菇、黑木耳、海帶</span>
+        </div>
+      </div>
+
+      <h3>🫒 3. 台灣好油：每餐約 1 大匙</h3>
+      <p>地中海飲食強調高不飽和脂肪、低飽和脂肪。在台灣不必非買進口橄欖油，在地好油一樣優秀：</p>
+      <img src="images/oils-spices.jpg" alt="台灣在地好油與天然辛香料" class="feature-img" />
+      <div class="grid-2">
+        <div class="info-card">
+          <div class="info-card-title">✨ 苦茶油・麻油・花生油</div>
+          <p>台灣在地的<strong>苦茶油、麻油、花生油</strong>，其單元不飽和脂肪酸含量皆不輸地中海飲食中的橄欖油！</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-title">🍳 烹調小撇步</div>
+          <p>避免高溫反覆油炸，多利用清炒、拌菜、蒸烤，保留好油與食材的天然營養。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 每天吃 -->
+    <section id="every-day" class="section">
+      <div class="section-header">
+        <span class="freq-badge badge-day">每天吃</span>
+        <h2>天然辛香料減鹽、堅果與乳品</h2>
+      </div>
+
+      <h3>🌿 1. 善用天然辛香料，減少用鹽份量</h3>
+      <p>利用台灣廚房最常見的辛香料提味，少鹽少醬油一樣香氣四溢：</p>
+      <div class="tag-cloud">
+        <span class="tag">蔥</span>
+        <span class="tag">薑</span>
+        <span class="tag">蒜</span>
+        <span class="tag">九層塔</span>
+        <span class="tag">香菜</span>
+        <span class="tag">茴香</span>
+        <span class="tag">紫蘇葉</span>
+        <span class="tag">洋蔥</span>
+        <span class="tag">辣椒</span>
+        <span class="tag">薄荷</span>
+        <span class="tag">咖哩</span>
+        <span class="tag">肉桂</span>
+        <span class="tag">八角</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="info-card">
+          <div class="info-card-title">🥜 2. 堅果種子類：每天 1–2 份</div>
+          <p>選擇原味無調味的核桃、杏仁、腰果、芝麻等，補充好油脂與微量元素（1 份約 1 湯匙）。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-title">🥛 3. 乳品類：每天 2 份</div>
+          <p>地中海飲食也建議攝取<strong>發酵食物</strong>，在台灣除了鮮奶，<strong>無糖優酪／優格</strong>是很棒的發酵乳製品選擇。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 每週吃 -->
+    <section id="every-week" class="section">
+      <div class="section-header">
+        <span class="freq-badge badge-week">每週吃</span>
+        <h2>優質蛋白質與頻率原則</h2>
+      </div>
+
+      <h3>🫘 1. 黃豆製品：每週至少 2 份</h3>
+      <p>常見 1 份換算：<strong>田字型板豆腐</strong>、<strong>3 塊小方豆干</strong>、或 <strong>1/3 片黑豆干</strong>。</p>
+
+      <div class="callout">
+        <strong>📌 營養師食材小常識</strong>
+        ① 黃豆製成的初級加工品（豆腐、豆干、豆漿）才是高品質蛋白質；<strong>素肚、麵腸、烤麩</strong>等屬於麵筋製品，蛋白質品質不如黃豆製品。<br />
+        ② <strong>油炸豆製品</strong>（如油豆腐、炸豆皮）含油量高，不建議頻繁食用。<br />
+        ③ <strong>雞蛋豆腐含磷量較高</strong>，若有腎臟疾病的民眾建議避免食用。
+      </div>
+
+      <details class="faq">
+        <summary>💡 病友常見疑問：天然黃豆製品可以安心吃嗎？</summary>
+        <div class="faq-body">
+          可以！天然黃豆製品（如板豆腐、豆干、無糖豆漿）所含的大豆異黃酮屬植物性來源，一般日常均衡飲食適量攝取是安全且優質的植物蛋白選擇，非常適合用來取代部分紅肉與加工肉品。唯獨<strong>高劑量濃縮保健品</strong>建議先與醫師或營養師討論。
+        </div>
+      </details>
+
+      <h3>🐟 2. 魚貝類：每週至少 2 份（1 兩約 1 份）</h3>
+      <p>富含優質蛋白與 ω-3 不飽和脂肪酸，台灣在地魚貝選擇超豐富：</p>
+      <div class="tag-cloud">
+        <span class="tag tag-fish">秋刀魚</span>
+        <span class="tag tag-fish">鯖魚</span>
+        <span class="tag tag-fish">鮭魚</span>
+        <span class="tag tag-fish">沙丁魚</span>
+        <span class="tag tag-fish">鱸魚</span>
+        <span class="tag tag-fish">台灣鯛（吳郭魚）</span>
+        <span class="tag tag-fish">虱目魚</span>
+        <span class="tag tag-fish">鱈魚 / 大比目魚</span>
+        <span class="tag tag-fish">黑鯧 / 白帶魚</span>
+        <span class="tag tag-fish">旗魚 / 鰹魚 / 鮪魚</span>
+        <span class="tag tag-fish">烏魚 / 石斑</span>
+        <span class="tag tag-fish">蝦仁 / 花枝</span>
+        <span class="tag tag-fish">牡蠣 / 文蛤</span>
+      </div>
+
+      <h3>🍗 3. 其他每週建議頻率</h3>
+      <div class="grid-2">
+        <div class="info-card">
+          <div class="info-card-title">✅ 適量攝取</div>
+          <p>• <strong>白肉（雞、鴨等）</strong>：每週約 2 份<br />• <strong>雞蛋</strong>：每週 2–4 份</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-title">⚠️ 留意上限</div>
+          <p>• <strong>紅肉（豬、牛、羊）</strong>：不超過 2 份<br />• <strong>馬鈴薯</strong>：不超過 3 份<br />• <strong>加工肉（香腸等）</strong>：不超過 1 份</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 儘量少吃 & 抗氧化飲品 -->
+    <section id="eat-less" class="section">
+      <div class="section-header">
+        <span class="freq-badge badge-less">儘量少吃＆飲品</span>
+        <h2>少精緻甜食，用在地食材取代紅酒</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="info-card">
+          <div class="info-card-title">🍰 儘量少吃</div>
+          <p><strong>蛋糕、餅乾、糖果</strong>與含糖飲料等精緻甜食，建議偶爾淺嚐即可，減少身體發炎與血糖波動。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-title">🍇 免酒精！台灣抗氧化替代食材</div>
+          <p>東方人肝臟酒精去氫酶普遍不足、對酒精耐受度弱（且臨床上<strong>癌症與慢性病友更建議不飲酒</strong>）。想攝取紅酒裡的多酚與花青素，改吃這些台灣好食材更安心：</p>
+          <p style="font-weight:700; color:var(--olive); margin-top:0.35rem;">🍵 茶類・🍇 巨峰葡萄・🫐 桑椹・🍊 柿子・🍫 黑巧克力</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三套示範便當 -->
+    <section id="bentos" class="section">
+      <div class="section-header">
+        <span class="freq-badge badge-olive">餐盤示範</span>
+        <h2>三套台式地中海示範套餐</h2>
+      </div>
+      <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:0.85rem;">點選下方套餐名稱，看看怎麼把金字塔原則直接裝進一盒便當裡：</p>
+
+      <div class="tab-bar" role="tablist">
+        <button class="tab-btn active" onclick="showBento('cod', this)">清蒸鱈魚套餐</button>
+        <button class="tab-btn" onclick="showBento('salmon', this)">檸香鮭魚套餐</button>
+        <button class="tab-btn" onclick="showBento('mackerel', this)">烤鯖魚套餐</button>
+      </div>
+
+      <!-- Bento 1 -->
+      <div id="bento-cod" class="bento-panel active">
+        <img src="images/bento-cod.jpg" alt="清蒸鱈魚套餐示範" class="bento-img" />
+        <ul class="dish-list">
+          <li><span class="dish-name">🐟 薑絲清蒸鱈魚</span><span class="freq-badge badge-week">每週吃：魚貝類 ≥2份</span></li>
+          <li><span class="dish-name">🧈 香椿豆腐</span><span class="freq-badge badge-week">每週吃：黃豆製品 ≥2份</span></li>
+          <li><span class="dish-name">🥩 滷豬腱肉</span><span class="freq-badge badge-week">每週吃：紅肉 ≤2份</span></li>
+          <li><span class="dish-name">🥬 炒綠蔬／紅鳳菜</span><span class="freq-badge badge-meal">每餐吃：蔬菜 ≥2份</span></li>
+          <li><span class="dish-name">🍚 紫米全穀飯</span><span class="freq-badge badge-meal">每餐吃：≥1/3 全穀雜糧</span></li>
+        </ul>
+      </div>
+
+      <!-- Bento 2 -->
+      <div id="bento-salmon" class="bento-panel">
+        <img src="images/bento-salmon.jpg" alt="檸香鮭魚套餐示範" class="bento-img" />
+        <ul class="dish-list">
+          <li><span class="dish-name">🐟 檸香鮭魚（佐核桃堅果）</span><span class="freq-badge badge-week">每週吃：魚貝 ≥2份＋堅果</span></li>
+          <li><span class="dish-name">🥚 滷小方干／蒸蛋</span><span class="freq-badge badge-week">每週吃：黃豆 ≥2份・蛋 2–4份</span></li>
+          <li><span class="dish-name">🍗 長豆雞片</span><span class="freq-badge badge-week">每週吃：白肉 2份</span></li>
+          <li><span class="dish-name">🥬 炒山蘇</span><span class="freq-badge badge-meal">每餐吃：蔬菜 ≥2份</span></li>
+        </ul>
+      </div>
+
+      <!-- Bento 3 -->
+      <div id="bento-mackerel" class="bento-panel">
+        <img src="images/bento-mackerel.jpg" alt="烤鯖魚套餐示範" class="bento-img" />
+        <ul class="dish-list">
+          <li><span class="dish-name">🐟 烤薄鹽鯖魚</span><span class="freq-badge badge-week">每週吃：魚貝類 ≥2份</span></li>
+          <li><span class="dish-name">🍗 腐皮雞捲</span><span class="freq-badge badge-week">每週吃：白肉 2份</span></li>
+          <li><span class="dish-name">🧅 洋蔥炒蛋</span><span class="freq-badge badge-day">辛香料每天吃＋蛋每週 2–4份</span></li>
+          <li><span class="dish-name">🥬 炒龍鬚菜／油菜</span><span class="freq-badge badge-meal">每餐吃：蔬菜 ≥2份</span></li>
+          <li><span class="dish-name">🍚 紫米全穀飯</span><span class="freq-badge badge-meal">每餐吃：≥1/3 全穀雜糧</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 一日三餐愛的小叮嚀 -->
+    <section id="meal-tips" class="section">
+      <div class="section-header">
+        <span class="freq-badge badge-meal">家常實踐</span>
+        <h2>一日三餐「愛的小叮嚀」</h2>
+      </div>
+
+      <div class="meal-tip-card">
+        <div class="meal-title">☀️ 早餐示範</div>
+        <div class="meal-menu">茶油麵線 ＋ 炒蔬菜 ＋ 開陽瓠瓜 ＋ 紅蘿蔔炒蛋</div>
+        <div class="meal-note">
+          <strong>愛的小叮嚀：</strong>很多台灣長者習慣「茶油麵線」單吃就當一餐，建議一定要搭配蔬菜與蛋等蛋白質菜餚，營養攝取才夠均衡喔！
+        </div>
+      </div>
+
+      <div class="meal-tip-card">
+        <div class="meal-title">🌤️ 午餐示範</div>
+        <div class="meal-menu">全穀／黑米飯 ＋ 滷瘦豬肉 ＋ 蔭豉鮮蚵豆腐 ＋ 炒紅莧菜 ＋ 素炒白花菜</div>
+        <div class="meal-note">
+          <strong>愛的小叮嚀：</strong>許多小朋友及長者還不習慣吃全穀飯，建議循序漸進，適量混入全穀米或黑米取代部分白米，就能多攝取纖維與微量營養素。
+        </div>
+      </div>
+
+      <div class="meal-tip-card">
+        <div class="meal-title">🌙 晚餐示範</div>
+        <div class="meal-menu">米飯 ＋ 烤秋刀魚 ＋ 絲瓜蝦仁 ＋ 鮮菜豆炒絞肉 ＋ 枸杞高麗菜</div>
+        <div class="meal-note">
+          <strong>愛的小叮嚀：</strong>雖然鼓勵多吃魚，但台灣常見先炸魚再拌炒濃重醬料，容易吃進過多油脂與鹽分。建議改以<strong>滷、蒸、烤</strong>為主，更能避免高溫破壞魚肉珍貴的 ω-3 不飽和脂肪酸！
+        </div>
+      </div>
+    </section>
+
+    <!-- 今日餐盤 30 秒自檢＆打卡 -->
+    <section id="checkin" class="section">
+      <div class="section-header">
+        <span class="freq-badge badge-olive">互動打卡</span>
+        <h2>今天我做到了幾項？</h2>
+      </div>
+      <p style="color:var(--text-muted); font-size:0.95rem;">勾選今天的飲食習慣並按下「送出打卡」，手機會自動幫您保留最近 7 天戰績，回診也可以直接給營養師看喔！</p>
+
+      <div class="nickname-row">
+        <label for="nicknameInput">暱稱或匿名代號（選填，不需填寫真實姓名）</label>
+        <input type="text" id="nicknameInput" class="nickname-input" maxlength="20" placeholder="例如：小美、阿明、或留白匿名" />
+      </div>
+
+      <div class="checklist" id="checklist">
+        <label class="check-item"><input type="checkbox" onchange="updateScore()" /><span>今天至少一餐吃到未精製全穀（糙米、紫米、地瓜等）</span></label>
+        <label class="check-item"><input type="checkbox" onchange="updateScore()" /><span>吃到 2 種以上不同顏色的台灣蔬菜</span></label>
+        <label class="check-item"><input type="checkbox" onchange="updateScore()" /><span>用天然辛香料（蔥薑蒜、九層塔等）提味少用鹽</span></label>
+        <label class="check-item"><input type="checkbox" onchange="updateScore()" /><span>蛋白質選了魚貝、豆腐／豆干或白肉</span></label>
+        <label class="check-item"><input type="checkbox" onchange="updateScore()" /><span>有足量喝水，並活動身體或和親友聊天</span></label>
+      </div>
+
+      <div class="score-box" id="scoreBox">
+        勾選上面的項目，幫今天的自己打氣吧！💪
+      </div>
+
+      <div class="checkin-actions">
+        <button type="button" class="btn-primary" id="submitBtn" onclick="submitCheckin()">✅ 儲存並送出今日打卡</button>
+        <button type="button" class="btn-secondary" onclick="copyReport()">📋 複製戰績貼回 LINE</button>
+      </div>
+      <div class="sync-status" id="syncStatus"></div>
+
+      <div class="history-card">
+        <div style="font-weight:900; margin-bottom:0.6rem; color:var(--text);">📅 我的打卡戰績（儲存在此手機）</div>
+        <div class="history-stats">
+          <div class="stat-box">
+            <div class="stat-num" id="statTotal">0 天</div>
+            <div class="stat-label">累積打卡天數</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" id="statStreak">0 天</div>
+            <div class="stat-label">連續打卡天數</div>
+          </div>
+        </div>
+        <div style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.4rem;">最近 7 天達成紀錄：</div>
+        <div class="days-grid" id="daysGrid"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>原著編撰：</strong>衛生福利部桃園醫院 營養科（109.02 台式地中海飲食衛教教材數位升級版）</p>
+      <p>本網頁供一般健康飲食衛教參考，所有插圖均為原創生成。<br />若您有腎臟疾病、糖尿病或癌症治療期間個別營養需求，請依主治醫師與營養師之個別指導為準。</p>
+    </footer>
+
+  </main>
+
+  <button class="back-top" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="回到頂端">▲ 回頂端</button>
+
+  <script>
+    // 📌 【營養師後台設定】已連結 Google 試算表打卡統計後台
+    const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyv1vQYR9C4bsEQhh8U5NvPLiTpo_E9fqF9f9TJeQzI3daxLMrAc8s3iHdGmgRFjeRatg/exec';
+
+    const STORAGE_KEY = 'tw_med_diet_history_v1';
+    const CLIENT_ID_KEY = 'tw_med_diet_client_id_v1';
+    const NICKNAME_KEY = 'tw_med_diet_nickname_v1';
+
+    function setFont(size, btn) {
+      document.documentElement.classList.remove('font-lg', 'font-xl');
+      if (size === 'lg') document.documentElement.classList.add('font-lg');
+      if (size === 'xl') document.documentElement.classList.add('font-xl');
+      document.querySelectorAll('.font-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function showBento(id, btn) {
+      document.querySelectorAll('.bento-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById('bento-' + id).classList.add('active');
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function getTodayStr(offsetDays = 0) {
+      const d = new Date();
+      d.setDate(d.getDate() + offsetDays);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
+    function getClientId() {
+      let id = localStorage.getItem(CLIENT_ID_KEY);
+      if (!id) {
+        id = 'u_' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+        localStorage.setItem(CLIENT_ID_KEY, id);
+      }
+      return id;
+    }
+
+    function loadHistory() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function getCheckedItems() {
+      return Array.from(document.querySelectorAll('#checklist .check-item input')).map(cb => cb.checked);
+    }
+
+    function updateScore() {
+      const items = document.querySelectorAll('#checklist .check-item');
+      let count = 0;
+      items.forEach(item => {
+        const cb = item.querySelector('input');
+        if (cb.checked) {
+          count++;
+          item.classList.add('checked');
+        } else {
+          item.classList.remove('checked');
+        }
+      });
+
+      const box = document.getElementById('scoreBox');
+      if (count === 0) {
+        box.textContent = '勾選上面的項目，幫今天的自己打氣吧！💪';
+      } else if (count <= 2) {
+        box.textContent = `完成 ${count} / 5 項！很好的開始，下一餐試著多加一道彩虹青菜吧 🥬`;
+      } else if (count <= 4) {
+        box.textContent = `完成 ${count} / 5 項！超棒的台式地中海實踐家，繼續保持喔 👏`;
+      } else {
+        box.textContent = `滿分 5 / 5 項！太優秀了，今天給身體最棒的護心抗發炎禮物 🌟`;
+      }
+      return count;
+    }
+
+    function renderHistory() {
+      const history = loadHistory();
+      const dates = Object.keys(history).sort();
+      const totalDays = dates.length;
+
+      // 計算連續打卡天數（從今天或昨天起算）
+      let streak = 0;
+      let cursor = history[getTodayStr(0)] ? 0 : -1;
+      while (history[getTodayStr(cursor)]) {
+        streak++;
+        cursor--;
+      }
+
+      document.getElementById('statTotal').textContent = `${totalDays} 天`;
+      document.getElementById('statStreak').textContent = `${streak} 天`;
+
+      const grid = document.getElementById('daysGrid');
+      grid.innerHTML = '';
+      for (let i = -6; i <= 0; i++) {
+        const dateStr = getTodayStr(i);
+        const rec = history[dateStr];
+        const cell = document.createElement('div');
+        cell.className = 'day-cell';
+        if (rec) {
+          cell.classList.add(rec.score === 5 ? 'perfect' : 'done');
+        }
+        const shortDate = i === 0 ? '今天' : dateStr.slice(5).replace('-', '/');
+        cell.innerHTML = `<span class="d-date">${shortDate}</span><span class="d-score">${rec ? rec.score + '/5' : '–'}</span>`;
+        grid.appendChild(cell);
+      }
+    }
+
+    async function submitCheckin() {
+      const btn = document.getElementById('submitBtn');
+      const status = document.getElementById('syncStatus');
+      const items = getCheckedItems();
+      const score = items.filter(Boolean).length;
+      const today = getTodayStr(0);
+      const nickname = (document.getElementById('nicknameInput').value || '').trim();
+
+      if (nickname) {
+        localStorage.setItem(NICKNAME_KEY, nickname);
+      }
+
+      // 1. 存入本機紀錄
+      const history = loadHistory();
+      history[today] = { score, items, updatedAt: new Date().toISOString() };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
+      renderHistory();
+
+      // 2. 若已設定 Google 試算表後台網址，匿名同步送出
+      if (GAS_WEB_APP_URL) {
+        btn.disabled = true;
+        status.textContent = '正在同步紀錄至衛教統計表...';
+        try {
+          await fetch(GAS_WEB_APP_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+              date: today,
+              nickname: nickname || '匿名病友',
+              score,
+              items,
+              clientId: getClientId()
+            })
+          });
+          status.textContent = `🎉 今日打卡（${score}/5 分）已儲存並匿名同步完成！`;
+        } catch (err) {
+          status.textContent = `✅ 今日打卡（${score}/5 分）已儲存在您的手機！（網路同步暫時未連線）`;
+        } finally {
+          btn.disabled = false;
+        }
+      } else {
+        status.textContent = `✅ 今日打卡（${score}/5 分）已儲存在您的手機紀錄！`;
+      }
+    }
+
+    function copyReport() {
+      const score = updateScore();
+      const history = loadHistory();
+      const totalDays = Object.keys(history).length;
+      const today = getTodayStr(0);
+      const text = `【台式地中海飲食打卡 ${today}】我今天做到 ${score}/5 項！${totalDays > 0 ? `（已累積打卡 ${totalDays} 天）` : ''} 💪`;
+      const status = document.getElementById('syncStatus');
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          status.textContent = '📋 已複製戰績文字，可以直接貼回 LINE 聊天室喔！';
+        }).catch(() => {
+          prompt('請長按複製以下戰績文字：', text);
+        });
+      } else {
+        prompt('請長按複製以下戰績文字：', text);
+      }
+    }
+
+    // 初始化：還原暱稱與今天已勾選的狀態
+    (function initCheckin() {
+      const savedNick = localStorage.getItem(NICKNAME_KEY);
+      if (savedNick) document.getElementById('nicknameInput').value = savedNick;
+
+      const history = loadHistory();
+      const todayRec = history[getTodayStr(0)];
+      if (todayRec && Array.isArray(todayRec.items)) {
+        const cbs = document.querySelectorAll('#checklist .check-item input');
+        cbs.forEach((cb, idx) => { cb.checked = !!todayRec.items[idx]; });
+        updateScore();
+      }
+      renderHistory();
+    })();
+  </script>
+</body>
+</html>
